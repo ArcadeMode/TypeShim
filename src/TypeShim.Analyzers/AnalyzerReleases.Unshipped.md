@@ -7,3 +7,9 @@ Rule ID | Category | Severity | Notes
 --------|----------|----------|-------
 TSHIM020 | Usage | Warning | TypeShimAnalyzer
 TSHIM021 | Usage | Info | TypeShimAnalyzer
+
+### Removed Rules
+
+Rule ID | Category | Severity | Notes
+--------|----------|----------|-------
+TSHIM007 | TypeChecking | Error | TypeShimAnalyzer
