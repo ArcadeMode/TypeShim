@@ -20,7 +20,6 @@ internal sealed class TypeShimAnalyzer : DiagnosticAnalyzer
         TypeShimDiagnostics.NoOverloadsRule,
         TypeShimDiagnostics.UnsupportedTypeRule,
         TypeShimDiagnostics.NonExportedTypeInInteropApiRule,
-        TypeShimDiagnostics.UnderDevelopmentTypeRule,
         TypeShimDiagnostics.NoGenericsTSExportRule,
         TypeShimDiagnostics.NoGenericsPublicMethodRule,
         TypeShimDiagnostics.MixedExportRule,
@@ -345,10 +344,6 @@ internal sealed class TypeShimAnalyzer : DiagnosticAnalyzer
         catch (NotSupportedTypeException)
         {
             return TypeShimDiagnostics.UnsupportedTypeRule;
-        }
-        catch (NotImplementedException)
-        {
-            return TypeShimDiagnostics.UnderDevelopmentTypeRule;
         }
         catch (NotSupportedGenericClassException)
         {

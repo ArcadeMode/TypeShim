@@ -29,3 +29,20 @@ TSHIM016 | Usage | Error | TypeShimAnalyzer
 TSHIM017 | TypeChecking | Error | TypeShimAnalyzer
 TSHIM018 | Usage | Error | TypeShimAnalyzer
 TSHIM019 | Usage | Error | TypeShimAnalyzer
+
+## Release 2.4.0
+
+### New Rules
+
+Rule ID | Category | Severity | Notes
+--------|----------|----------|-------
+TSHIM020 | Usage | Warning | TypeShimAnalyzer
+TSHIM021 | Usage | Info | TypeShimAnalyzer
+
+## Release 2.5.1
+
+### Removed Rules
+
+Rule ID | Category | Severity | Notes
+--------|----------|----------|-------
+TSHIM007 | TypeChecking | Error | TypeShimAnalyzer
